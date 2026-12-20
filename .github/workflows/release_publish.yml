@@ -152,7 +152,7 @@ jobs:
         with:
           name: release_info
           path: result.json
-          retention-days: 90
+          retention-days: 30
 
       - name: Send Success Slack notification
         uses: ./.github/actions/slack-notification
