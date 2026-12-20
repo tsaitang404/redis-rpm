@@ -135,6 +135,7 @@ jobs:
           ls -lh dist/
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 30
           name: redis-rpm-${{ matrix.distro }}${{ matrix.version }}-${{ matrix.arch }}
           path: dist/*.rpm
 
