@@ -110,7 +110,7 @@ jobs:
         with:
           name: release_handle
           path: result.json
-          retention-days: 90
+          retention-days: 30
 
   # Notify only about build failures
   # as publish workflow will notify about publish success or failure
